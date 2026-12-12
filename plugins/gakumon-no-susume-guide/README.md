@@ -13,7 +13,7 @@
 2. 本を名指しした問い: 「『学問のすすめ』は、学ぶ意味をどう言っていますか。原文で教えてください。」
    → 同梱の本文を開き、原文の一節を編の名前つきで引いて、言い換えと分けて示します。
 3. 本に書いていないこと: 「『学問のすすめ』は、SNS との付き合い方について何か言っていますか。」
-   → 本には書いていないと答えたうえで、近い考え方が本にあれば、その一節を示します。
+   → 最初に「この本には書かれていません」と伝えたうえで、関係する編の考え方から言えることを、見出しを分けて添えます。
 
 ## このプラグインがすること・しないこと
 
@@ -39,7 +39,7 @@ Examples (no trigger phrase is needed once the plugin is added):
 
 1. An everyday question that does not name the book, such as "A member of my team keeps repeating the same mistake and I end up speaking harshly. What should I do?" Claude answers as usual, then adds a short section with one passage from the book, the part it comes from, and a paraphrase.
 2. A question that names the book, such as "What does Gakumon no Susume say about why we study? Please quote the original." Claude opens the bundled text and quotes a passage with the name of the part, separate from the paraphrase.
-3. A topic the book does not cover, such as "Does Gakumon no Susume say anything about social media?" Claude says the book does not cover it, and shows a related passage if there is one.
+3. A topic the book does not cover, such as "Does Gakumon no Susume say anything about social media?" Claude first says the book does not cover it, then adds, under a separate heading, what can be said from the ideas in related parts of the book.
 
 It is free and has no time limit. The plugin contains only one instruction file and the text files of the book. It sends no data anywhere, runs no code, and does not change any Claude settings. The text comes from Aozora Bunko; the author died in 1901 and the copyright term has expired. Published by secondbrain.guide (信濃ロボティクスイノベーションズ合同会社).
 
