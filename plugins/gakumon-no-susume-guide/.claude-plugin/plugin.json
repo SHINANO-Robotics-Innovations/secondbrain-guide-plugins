@@ -6,5 +6,16 @@
   "author": {
     "name": "信濃ロボティクスイノベーションズ合同会社"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "学問のすすめ",
+    "福沢諭吉",
+    "名著",
+    "古典",
+    "青空文庫",
+    "Fukuzawa Yukichi",
+    "Gakumon no Susume",
+    "Japanese classics"
+  ],
+  "repository": "https://github.com/SHINANO-Robotics-Innovations/secondbrain-guide-plugins"
 }
