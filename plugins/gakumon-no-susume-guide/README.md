@@ -20,6 +20,10 @@
 - 入っているのは、指示の文書 1 つ（SKILL.md）と、編ごとの本文の文書（references/）だけです。
 - 外部へデータを送りません。プログラムを実行しません。Claude の設定を変えません。
 
+## お問い合わせ
+
+不具合やお気づきの点は、https://github.com/SHINANO-Robotics-Innovations/secondbrain-guide-plugins/issues にお寄せください。
+
 ## 出典
 
 - 本文: 青空文庫（https://www.aozora.gr.jp/cards/000296/card47061.html）
@@ -41,6 +45,6 @@ Examples (no trigger phrase is needed once the plugin is added):
 2. A question that names the book, such as "What does Gakumon no Susume say about why we study? Please quote the original." Claude opens the bundled text and quotes a passage with the name of the part, separate from the paraphrase.
 3. A topic the book does not cover, such as "Does Gakumon no Susume say anything about social media?" Claude first says the book does not cover it, then adds, under a separate heading, what can be said from the ideas in related parts of the book.
 
-It is free and has no time limit. The plugin contains only one instruction file and the text files of the book. It sends no data anywhere, runs no code, and does not change any Claude settings. The text comes from Aozora Bunko; the author died in 1901 and the copyright term has expired. Published by secondbrain.guide (信濃ロボティクスイノベーションズ合同会社).
+It is free and has no time limit. The plugin contains only one instruction file and the text files of the book. It sends no data anywhere, runs no code, and does not change any Claude settings. The text comes from Aozora Bunko; the author died in 1901 and the copyright term has expired. Published by secondbrain.guide (信濃ロボティクスイノベーションズ合同会社). Please report problems at https://github.com/SHINANO-Robotics-Innovations/secondbrain-guide-plugins/issues .
 
 Changes made to the Aozora Bunko text: ruby (reading aids) and the transcriber's notes were removed, one character written as a note in the source (搐, in part 15) was restored as a character, the text was split into one file per part, and some long paragraphs were divided at sentence ends. The wording itself is unchanged.
