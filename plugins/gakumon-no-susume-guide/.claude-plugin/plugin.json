@@ -1,0 +1,10 @@
+{
+  "name": "gakumon-no-susume-guide",
+  "displayName": "『学問のすすめ』から一言",
+  "version": "0.3.1",
+  "description": "福沢諭吉『学問のすすめ』の原文の一節と編を、相談の答えに添える。本文は青空文庫のものを同梱し、引用はそこから引く。",
+  "author": {
+    "name": "信濃ロボティクスイノベーションズ合同会社"
+  },
+  "license": "MIT"
+}
