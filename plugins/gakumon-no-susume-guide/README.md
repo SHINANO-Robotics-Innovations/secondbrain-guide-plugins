@@ -4,6 +4,17 @@
 
 無料で、期限はありません。出しているのは 信濃ロボティクスイノベーションズ合同会社（secondbrain.guide）です。
 
+## 使い方の例
+
+入れるだけで働きます。呼び出しの言葉は要りません。
+
+1. 書名を出さない相談: 「部下に何度言っても同じミスをくり返されて、つい強く言ってしまいます。どうしたらいいでしょうか。」
+   → 相談にふつうに答えたあと、「『学問のすすめ』から一言」として、合う原文の一節と編、いまの言葉での言い換えを添えます。
+2. 本を名指しした問い: 「『学問のすすめ』は、学ぶ意味をどう言っていますか。原文で教えてください。」
+   → 同梱の本文を開き、原文の一節を編の名前つきで引いて、言い換えと分けて示します。
+3. 本に書いていないこと: 「『学問のすすめ』は、SNS との付き合い方について何か言っていますか。」
+   → 本には書いていないと答えたうえで、近い考え方が本にあれば、その一節を示します。
+
 ## このプラグインがすること・しないこと
 
 - 入っているのは、指示の文書 1 つ（SKILL.md）と、編ごとの本文の文書（references/）だけです。
@@ -23,6 +34,12 @@
 ## English
 
 This plugin bundles the full text of Fukuzawa Yukichi's "Gakumon no Susume" (An Encouragement of Learning, 17 parts, first published 1872 to 1876, public domain) as a single skill. After Claude answers an everyday question about work or life, the skill adds one fitting passage from the book, the part it comes from, and a plain modern Japanese paraphrase. It also works when the user does not name the book or the author. Quotations are copied from the bundled text, not from memory or web search, and the skill says so when the book does not cover a topic.
+
+Examples (no trigger phrase is needed once the plugin is added):
+
+1. An everyday question that does not name the book, such as "A member of my team keeps repeating the same mistake and I end up speaking harshly. What should I do?" Claude answers as usual, then adds a short section with one passage from the book, the part it comes from, and a paraphrase.
+2. A question that names the book, such as "What does Gakumon no Susume say about why we study? Please quote the original." Claude opens the bundled text and quotes a passage with the name of the part, separate from the paraphrase.
+3. A topic the book does not cover, such as "Does Gakumon no Susume say anything about social media?" Claude says the book does not cover it, and shows a related passage if there is one.
 
 It is free and has no time limit. The plugin contains only one instruction file and the text files of the book. It sends no data anywhere, runs no code, and does not change any Claude settings. The text comes from Aozora Bunko; the author died in 1901 and the copyright term has expired. Published by secondbrain.guide (信濃ロボティクスイノベーションズ合同会社).
 
